@@ -1,0 +1,24 @@
+# macOS System files
+.DS_Store
+
+# Frontend build and dependencies
+clipboard-frontend/node_modules/
+clipboard-frontend/dist/
+clipboard-frontend/.angular/
+clipboard-frontend/.vscode/
+
+# Backend build and IDE settings
+clipboard-backend/target/
+clipboard-backend/.idea/
+clipboard-backend/*.class
+clipboard-backend/*.jar
+clipboard-backend/*.war
+clipboard-backend/.metadata/
+clipboard-backend/.classpath
+clipboard-backend/.project
+clipboard-backend/.settings/
+
+# Temp files
+*.log
+tmp/
+temp/
