@@ -24,8 +24,13 @@ export interface ToastMessage {
 })
 export class ClipboardService implements OnDestroy {
 
-  private readonly API_URL = 'http://localhost:8080/api';
-  private readonly WS_URL = 'http://localhost:8080/ws';
+  private readonly API_URL = typeof window !== 'undefined' && window.location.hostname === 'localhost'
+    ? 'http://localhost:8080/api'
+    : 'https://clipsync-backend-05w3.onrender.com/api';
+
+  private readonly WS_URL = typeof window !== 'undefined' && window.location.hostname === 'localhost'
+    ? 'http://localhost:8080/ws'
+    : 'https://clipsync-backend-05w3.onrender.com/ws';
 
   private client: Client | null = null;
 
